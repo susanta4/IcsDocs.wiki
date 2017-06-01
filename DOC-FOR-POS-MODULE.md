@@ -1,4 +1,5 @@
-# **OverView:**-This module is for purchase and sales of items across departments. Roles involved here--
+# **OverView:**-
+This module is for purchase and sales of items across departments. Roles involved here--
 
 * ItemAdmin
 * POSAdmin
@@ -8,11 +9,13 @@
 only POSAdmin is allowed to purchase or sales items for a department.
 Itemadmin responsible for managing items(which item can be purchase or sale by a department). To purchase or sale items invoice needs to be created.
 # **Roles :**
-## ItemAdmin  - 
+### ItemAdmin  - 
 This role is useful only if items of some departments managed by third person that is ItemAdmin. That means items are centralized across department ,individual department can not add new items or delete existing items. only ItemAdmin can add or delete items for those departments.Items of which department has to mange by ItemAdmin will be assigned by Admin.More about Admin role is provided at Admin role section.
 Note: From system/coding(for programmer) point of view two types of role has to be assigned :i. IndividualRole -**ItemAdmin **ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN**
 
-## PosAdmin --
+### PosAdmin --
+
+### Admin --
 
 # **DataModel**
  _Data model for ItemAdmin_ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
@@ -37,12 +40,12 @@ Note: From system/coding(for programmer) point of view two types of role has to 
  
  _DataModel for POSAdmin_ - On loging to system 4tabs(ItemManagement,PurchaseManagement,SalesManagement,Report,Configuration) will be available. 
   1. ItemManagement - This will open 4 table regarding item information,buttons below tables are used for some specific action.
-       a) 1st table(Item List) : Item attribute details are as above.
-       b) 2nd table(Item Vendor List) : it gives details about vendor of a specific item. 
-       c) 3rd table(Item Taker List) : it gives information about the taker of a specific item
-       d) 4th table(Item Loss List) : Information of loss details for an item
+       a) 1st table(Item List) :+1:  Item attribute details are as above.
+       b) 2nd table(Item Vendor List) :+1:  it gives details about vendor of a specific item. 
+       c) 3rd table(Item Taker List) :+1:  it gives information about the taker of a specific item
+       d) 4th table(Item Loss List) :+1:  Information of loss details for an item
   2. PurchaseManagement - This will open 2 tables regarding invoice with item details for purchased items.
-     a) 1st table(Purchase Invoice List) : It gives invoice details of purchasing items.Data model is as follows 
+     a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
         * 
         *
         *
@@ -52,7 +55,7 @@ Note: From system/coding(for programmer) point of view two types of role has to 
         *
         *
         *
-     b) 2nd table(Purchase Line Item(s)) :It gives item details for a specific invoice.Data model is as follows
+     b) 2nd table(Purchase Line Item(s)) :+1: It gives item details for a specific invoice.Data model is as follows
         *
         *
         *
@@ -62,7 +65,7 @@ Note: From system/coding(for programmer) point of view two types of role has to 
         *
         *
   3. SalesManagement - This will open 2 tables regarding invoice with item details for sales items.
-     a) 1st table(Purchase Invoice List) : It gives invoice details of purchasing items.Data model is as follows 
+     a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
         * 
         *
         *
