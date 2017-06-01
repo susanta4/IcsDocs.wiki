@@ -8,7 +8,8 @@
 only POSAdmin is allowed to purchase or sales items for a department.
 Itemadmin responsible for managing items(which item can be purchase or sale by a department). To purchase or sale items invoice needs to be created.
 # **Roles :**
-## ItemAdmin  - This role is useful only if items of some departments managed by third person that is ItemAdmin. That means items are centralized across department ,individual department can not add new items or delete existing items. only ItemAdmin can add or delete items for those departments.Items of which department has to mange by ItemAdmin will be assigned by Admin.More about Admin role is provided at Admin role section.
+## ItemAdmin  - 
+This role is useful only if items of some departments managed by third person that is ItemAdmin. That means items are centralized across department ,individual department can not add new items or delete existing items. only ItemAdmin can add or delete items for those departments.Items of which department has to mange by ItemAdmin will be assigned by Admin.More about Admin role is provided at Admin role section.
 Note: From system/coding(for programmer) point of view two types of role has to be assigned :i. IndividualRole -**ItemAdmin **ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN**
 
 ## PosAdmin --
