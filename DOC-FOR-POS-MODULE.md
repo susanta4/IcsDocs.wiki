@@ -9,7 +9,7 @@ This module is for purchase and sales of items across departments. Roles involve
 only POSAdmin is allowed to purchase or sales items for a department.
 Itemadmin responsible for managing items(which item can be purchase or sale by a department). To purchase or sale items invoice needs to be created.
 # **Roles :**
-### ItemAdmin  - 
+### ItemAdmin  -- 
 This role is useful only if items of some departments managed by third person that is ItemAdmin. That means items are centralized across department ,individual department can not add new items or delete existing items. only ItemAdmin can add or delete items for those departments.Items of which department has to mange by ItemAdmin will be assigned by Admin.More about Admin role is provided at Admin role section.
 Note: From system/coding(for programmer) point of view two types of role has to be assigned :i. IndividualRole -**ItemAdmin **ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN**
 
@@ -18,7 +18,7 @@ Note: From system/coding(for programmer) point of view two types of role has to 
 ### Admin --
 
 # **DataModel**
- _Data model for ItemAdmin_ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
+ __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
  the user.
   1. ItemManageMent :+1: This will open a table regarding item information,button below that table are used to manage 
    items(add,update,delete).Item attribute(column details) given below.
@@ -38,7 +38,7 @@ Note: From system/coding(for programmer) point of view two types of role has to 
   3. Configuration :+1: 
 
  
- _DataModel for POSAdmin_ - On loging to system 4tabs(ItemManagement,PurchaseManagement,SalesManagement,Report,Configuration) will be available. 
+ **_DataModel for POSAdmin_** - On loging to system 4tabs(ItemManagement,PurchaseManagement,SalesManagement,Report,Configuration) will be available. 
   1. ItemManagement - This will open 4 table regarding item information,buttons below tables are used for some specific action.
        a) 1st table(Item List) :+1:  Item attribute details are as above.
        b) 2nd table(Item Vendor List) :+1:  it gives details about vendor of a specific item. 
@@ -87,4 +87,4 @@ Note: From system/coding(for programmer) point of view two types of role has to 
   4. Report - 
   5. Configuration - 
 
- # ** Use Cases:**
+  # **Use Cases :**
