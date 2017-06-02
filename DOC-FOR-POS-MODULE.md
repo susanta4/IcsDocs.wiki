@@ -132,9 +132,8 @@ Note: From system/coding(for programmer) point of view two types of role has to 
   5. Configuration - 
 
   # **Use Cases :**
-     ### _For ItemAdmin_ -
-
-  ItemAdmin can add,delete,update items for the departments which are assigned by Admin. He can set some configuration and show item related report.Some Important Use cases are given --
+ ### _For ItemAdmin-
+     ItemAdmin can add,delete,update items for the departments which are assigned by Admin. He can set some configuration and show item related report.Some Important Use cases are given --
 
 _How to add item by ItemAdmin and what is its effect?_
 `Ans` : By two ways ItemAdmin can ad item 1.Using add button in the Item list table. 2. Through bulk upload.
