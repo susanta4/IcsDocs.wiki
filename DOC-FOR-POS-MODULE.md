@@ -39,11 +39,44 @@ Note: From system/coding(for programmer) point of view two types of role has to 
 
  
  **_DataModel for POSAdmin_** - On loging to system 4tabs(ItemManagement,PurchaseManagement,SalesManagement,Report,Configuration) will be available. 
+
   1. ItemManagement - This will open 4 table regarding item information,buttons below tables are used for some specific action.
        a) 1st table(Item List) :+1:  Item attribute details are as above.
-       b) 2nd table(Item Vendor List) :+1:  it gives details about vendor of a specific item. 
-       c) 3rd table(Item Taker List) :+1:  it gives information about the taker of a specific item
-       d) 4th table(Item Loss List) :+1:  Information of loss details for an item
+
+       b) 2nd table(Item Vendor List) :+1:  it gives details about vendor of a specific item. Column details are as follows.
+
+        *
+        * 
+        *
+        *
+        *
+        *
+        *
+        *
+
+
+       c) 3rd table(Item Taker List) :+1:  it gives information about the taker of a specific item.Column details are as follows.
+
+        *
+        * 
+        *
+        *
+        *
+        *
+        *
+        *
+
+       d) 4th table(Item Loss List) :+1:  Information of loss details for an item.Column details are as follows.
+
+        *
+        * 
+        *
+        *
+        *
+        *
+        *
+        *
+
   2. PurchaseManagement - This will open 2 tables regarding invoice with item details for purchased items.
      a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
         * 
