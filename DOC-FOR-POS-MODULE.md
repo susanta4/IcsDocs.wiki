@@ -132,5 +132,65 @@ Note: From system/coding(for programmer) point of view two types of role has to 
   5. Configuration - 
 
   # **Use Cases :**
-     _For ItemAdmin_ -
-        Item admin can add,delete,update items for the departments which are assigned by Admin. Setting some configuration and showing item related report is also possible to ItemAdmin.
+     ### _For ItemAdmin_ -
+        ItemAdmin can add,delete,update items for the departments which are assigned by Admin. He can set some configuration and show item related report.Some Important Use cases are given --
+
+_How to add item by ItemAdmin and what is its effect?_
+`Ans` : By two ways ItemAdmin can ad item 1.Using add button in the Item list table. 2. Through bulk upload.
+
+  **1. Using add button** : click on add(+) button -> then fill itemname,category,brand,othername,description,rate -> click save(square button appear after click add(+) button). Among attributes itemname is mandatory others are optional.
+ This action will add the same item to other departments which are assigned to this itemAdmin by Admin.
+
+**2. Through bulk upload** : First make a file(.csv) with columns itemname,category,brand,othername,description,rate. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
+
+_How to update item details by ItemAdmin ?_
+  `Ans` : Some specific attribute( itemname,category,brand,othername,description,rate) can be updated by itemAdmin.To update a item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> mke your changes -> click save . This change will reflect to the same item of other departments which are managed by itemDmin.
+
+_How to delete item by ItemAdmin ?_
+  `Ans` : select an item first then click delete(left bottom corner of item list table with a dustbin icon) button.
+   This will delete the same item of other departments which are managed by itemDmin.
+
+_How to export item details to excel by ItemAdmin ?_
+ `Ans` : click on export button present below the item list table. it will download an file(.rar) extract this file you will get the excel sheet.
+
+
+### _For POSAdmin_ -
+        POSAdmin can add,delete,update items only if the items of his department is not managed by ItemAdmin.If items are managed by ItemAdmin then, POSAdmin can only update some attribute(rate,stock) of a item. Most important role of POSAdmin is to purchase and sales of items. After all he can set some configuration and show item related report.Some Important Use cases are given --
+
+_How to add item by POSAdmin and what is its effect?_
+`Ans` : POSAdmin  can add items only if items are not managed by ItemAdmin for his epartment. By two ways POSAdmin can ad item 1.Using add button in the Item list table. 2. Through bulk upload.
+
+  **1. Using add button** : click on add(+) button -> then fill item details -> click save(square button appear after click add(+) button). Among attributes itemname is mandatory others are optional.
+ 
+**2. Through bulk upload** : First make a file(.csv) with columns itemname,category,brand,othername,description,rate,stock,worth,expiryDate,location,Threshold. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
+
+_How to update item details by POSAdmin?_
+  `Ans` : If items are managed by ItemAdmin then only rate and stock can be upadated by POSAdmin for rest of the changes contact ItenADmin. To update an item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> mke your changes -> click save .
+
+_How to delete item by ItemAdmin ?_
+  `Ans` : If items are managed by ItemAdmin then POSAdmin can not delete item. Else select an item first then click delete(left bottom corner of item list table with a dustbin icon) button.
+
+_How to export item details to excel by ItemAdmin ?_
+ `Ans` : click on export button present below the item list table. it will download an file(.rar) extract this file you will get the excel sheet.
+
+_How to purchase item / create invoice by POSAdmin ?_
+ `Ans` : Three ways are there - 1. Using purchseEntry button(present top left corner of the page) 2.Manually by creating invoice and adding lineitems using buttons of Purchase Invoice List and Purchase Line Item(s) respectively. 3. Through bulk upload.
+
+ **1.  Using purchseEntry button** : Either you can create new invoice or add item in an existing invoice with status Draft.To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
+It will open a dialog with following options in two sections -- To,Department,Item,Unit,TotalWithoutTax,TaxRate,Quantity.
+To - Raised for which person.Put name of that person
+
+Department - Issued by which department. Choose department from dropdown
+
+Item - Enter a few letter of an item it will so related items,choose one,on choose it will show details in the bottom table.
+
+Unit - choose unit.
+
+TotalWithoutTax - Enter total amount without calculating tax,immediate change will occur to the rate and totalPerItem of the bottom table. This field is mandatory.
+
+Taxrate - if applicable put taxRate,immediate change will occur to the rate and totalPerItem of the bottom table. eg. for 5% taxRate only put 5
+
+Quantity - Give quantity of the item,immediate change will occur to the rate and totalPerItem of the bottom table.press enter to add this item to the bottom table row.
+
+`**Note :**` You can modify rate and orderQty at bottom table. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+ 
