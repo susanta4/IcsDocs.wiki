@@ -159,6 +159,9 @@ _How to export item details to excel by ItemAdmin ?_
 ### _For POSAdmin_ -
         POSAdmin can add,delete,update items only if the items of his department is not managed by ItemAdmin.If items are managed by ItemAdmin then, POSAdmin can only update some attribute(rate,stock) of a item. Most important role of POSAdmin is to purchase and sales of items. After all he can set some configuration and show item related report.Some Important Use cases are given --
 
+### This are the functionality of ITEM MANAGEMENT tab
+***
+
 _How to add item by POSAdmin and what is its effect?_
 `Ans` : POSAdmin  can add items only if items are not managed by ItemAdmin for his epartment. By two ways POSAdmin can ad item 1.Using add button in the Item list table. 2. Through bulk upload.
 
@@ -177,6 +180,10 @@ _How to delete item by ItemAdmin ?_
 _How to export item details to excel by ItemAdmin ?_
 
  `Ans` : click on export button present below the item list table. it will download an file(.rar) extract this file you will get the excel sheet.
+
+### This are the functionality of PURCHASE MANAGEMENT tab
+***
+
 
 _How to purchase item / create invoice by POSAdmin ?_
 
@@ -216,6 +223,10 @@ How to add items in an existing invoice ?
  After completing above steps,select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Sales Line Item(s)' table  -> then fill itemName(item should be  present to that department,if not it will create new item if permission granted for that department,to know how to add item to a department go to item management section of this doc) and other details -> click save(square button appear after click add(+) button). To know meaning of the attributes/columns go to  data model section for this table.
 
 **Note** :+1: Amount for line items will be calculated depending on provided input details - if totalWithoutTax and tax rate is provided then after adding tax to that total totalWithTax and rate will be calculated. else if totalWithTax and taxrate is provided then after deducting tax from that total totalWithoutTax and rate will be calculated. else if only rate is provided then totalwithTax will be calculated as quantity*rate.
+
+### This are the functionality of SALES MANAGEMENT tab
+***
+
 
 _How to sale item / create sales invoice by POSAdmin ?_
 
