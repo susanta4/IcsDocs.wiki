@@ -294,7 +294,7 @@ How to change the status of an Sales invoice from 'DRAFT' to 'PREPARE'?
 Ans : After selecting an invoice click prepare(present below the 'Sales Invoice List' table).
 
 What is use of 'Hold' button in Purchase invoice ?
-
+Ans : 
 
 
 
