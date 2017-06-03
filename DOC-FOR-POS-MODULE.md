@@ -183,6 +183,7 @@ _How to purchase item / create invoice by POSAdmin ?_
 creating new invoice and adding items to it--
 **To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
 It will open a dialog with following options in two sections -- To,Department,Item,Unit,TotalWithoutTax,TaxRate,Quantity.
+
 To - Raised for which person.Put name of that person
 
 Department - Issued by which department. Choose department from dropdown
@@ -202,4 +203,32 @@ How to add items in an existing invoice ?
 
 `**Note :**` You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
 
+
+
+_How to sale item / create sales invoice by POSAdmin ?_
+ `Ans` : Three ways are there - 1. Using salesEntry button(present top left corner of the page) 2.Manually by creating invoice and adding lineitems using buttons of Sales Invoice List and SalesLine Item(s) respectively. 3. Through bulk upload.
+
+ **1.  Using salesEntry button** : This will create invoice and invoice item at once. Here either you can create new invoice or add item in an existing invoice( if status is Draft).
+
+creating new invoice and adding items to it--
+**To create a new invoice click on salesEntry button without selecting any rows of SalesInvoice List table.
+It will open a dialog with following options in two sections -- To,Department,Item,Unit,Quantity.
+
+**To** - Raised for which person.Put name of that person
+
+**Department** - Issued by which department. Choose department from dropdown
+
+**Item** - Enter a few letter of an item it will so related items,choose one,on choose it will show details in the bottom table.
+
+**Unit** - choose unit.
+
+**Quantity** - Give quantity of the item,immediate change will occur to the rate and totalPerItem of the bottom table.press enter to add this item to the bottom table row.
+
+
+
+How to add items in an existing invoice ?
+**This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Sales Invoice List table then click salesEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
+
+`**Note :**` The rate shows in bottom table for the item is calculated with tax. If overhead percentage 
+ applicable then it will add to rate automatically. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
  
