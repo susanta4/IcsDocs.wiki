@@ -178,7 +178,10 @@ _How to export item details to excel by ItemAdmin ?_
 _How to purchase item / create invoice by POSAdmin ?_
  `Ans` : Three ways are there - 1. Using purchseEntry button(present top left corner of the page) 2.Manually by creating invoice and adding lineitems using buttons of Purchase Invoice List and Purchase Line Item(s) respectively. 3. Through bulk upload.
 
- **1.  Using purchseEntry button** : Either you can create new invoice or add item in an existing invoice with status Draft.To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
+ **1.  Using purchseEntry button** : This will create invoice and invoice item at once.Either you can create new invoice or add item in an existing invoice with status Draft.
+
+creating new invoice and adding items to it--
+**To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
 It will open a dialog with following options in two sections -- To,Department,Item,Unit,TotalWithoutTax,TaxRate,Quantity.
 To - Raised for which person.Put name of that person
 
@@ -194,5 +197,9 @@ Taxrate - if applicable put taxRate,immediate change will occur to the rate and 
 
 Quantity - Give quantity of the item,immediate change will occur to the rate and totalPerItem of the bottom table.press enter to add this item to the bottom table row.
 
-`**Note :**` You can modify rate and orderQty at bottom table. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+How to add items in an existing invoice ?
+**This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Purchase Invoice List table then click purchaseEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
+
+`**Note :**` You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+
  
