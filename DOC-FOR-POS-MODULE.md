@@ -82,28 +82,28 @@ i. IndividualRole - **ItemAdmin** ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN*
   2. PurchaseManagement - This will open 2 tables regarding invoice with item details for purchased items.
 
      a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
-        * InvoiceNo :+1: 
-        * Date :+1: 
-        * Vendor :+1: 
-        * ItemTotal :+1: 
-        * Extra :+1: 
-        * Discount :+1: 
-        * InvoiceAmount :+1: 
-        * Department :+1: 
-        * Comments :+1: 
-        * Mode :+1: 
-        * PaymentReference :+1: 
-        * Status :+1: 
+        * InvoiceNo :+1: Invoice No(String).If not provided will auto generate
+        * Date :+1: Purchase date .eg. 12-12-2017(using date picker you can choose date)
+        * Vendor :+1:  Vendor name(String)
+        * ItemTotal :+1: float data type
+        * Extra :+1: if there is any extra amount(float data type).
+        * Discount :+1: if there is any discount(float data type).
+        * InvoiceAmount :+1: will auto calculate(float data type)
+        * Department :+1: Department name(String)
+        * Comments :+1: data type string
+        * Mode :+1: Payment Mode(String) eg. CASH,NEFT,RTGS etc
+        * PaymentReference :+1: auto generated(data type string)
+        * Status :+1: invoice status(String). eg. DRAFT,PREPARED,CANCELLED etc
 
      b) 2nd table(Purchase Line Item(s)) :+1: It gives item details for a specific invoice.Data model is as follows
-        * ItemName :+1: 
-        * Qty :+1: 
-        * Unit :+1: 
-        * TotalWithoutTax :+1: 
-        * TaxRate :+1: 
-        * Rate :+1: 
-        * TotalWithTax :+1: 
-        * Description :+1: 
+        * ItemName :+1: Item name(string)
+        * Qty :+1: item quantity(Big Dwcimal)
+        * Unit :+1: Item unit(String) eg. KG,L,ML etc
+        * TotalWithoutTax :+1: total item amount without tax.(Big Decimal)
+        * TaxRate :+1: Tax rate per item(Big Decimal)
+        * Rate :+1: Rate per item(Big Decimal)
+        * TotalWithTax :+1: Total item amount with tax(Big Decimal)
+        * Description :+1: about item(String)
 
   3. SalesManagement - This will open 2 tables regarding invoice with item details for sales items.
      
@@ -146,7 +146,7 @@ _How to add item by ItemAdmin and what is its effect?_
 **2. Through bulk upload** : First make a file(.csv) with columns itemname,category,brand,othername,description,rate. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
 
 _How to update item details by ItemAdmin ?_
-  `Ans` : Some specific attribute( itemname,category,brand,othername,description,rate) can be updated by itemAdmin.To update a item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> mke your changes -> click save . This change will reflect to the same item of other departments which are managed by itemDmin.
+  `Ans` : Some specific attribute( itemname,category,brand,othername,description,rate) can be updated by itemAdmin.To update a item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> make your changes -> click save . This change will reflect to the same item of other departments which are managed by itemDmin.
 
 _How to delete item by ItemAdmin ?_
   `Ans` : select an item first then click delete(left bottom corner of item list table with a dustbin icon) button.
@@ -211,7 +211,7 @@ Quantity - Give quantity of the item,immediate change will occur to the rate and
 
 How to add items in an existing invoice ?
 
-**This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Purchase Invoice List table then click purchaseEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
+`Ans : ` This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Purchase Invoice List table then click purchaseEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
 
 `**Note :**` You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
 
@@ -222,7 +222,7 @@ How to add items in an existing invoice ?
   steps to follow to create invoice - click on add(+) button present in the 'Purchase Invoice List' table  -> then fill editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns go to  data model section above.
  After completing above steps,select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Sales Line Item(s)' table  -> then fill itemName(item should be  present to that department,if not it will create new item if permission granted for that department,to know how to add item to a department go to item management section of this doc) and other details -> click save(square button appear after click add(+) button). To know meaning of the attributes/columns go to  data model section for this table.
 
-**Note** :+1: Amount for line items will be calculated depending on provided input details - if totalWithoutTax and tax rate is provided then after adding tax to that total totalWithTax and rate will be calculated. else if totalWithTax and taxrate is provided then after deducting tax from that total totalWithoutTax and rate will be calculated. else if only rate is provided then totalwithTax will be calculated as quantity*rate.
+**Note ** :+1: Amount for line items will be calculated depending on provided input details - if totalWithoutTax and tax rate is provided then after adding tax to that total totalWithTax and rate will be calculated. else if totalWithTax and taxrate is provided then after deducting tax from that total totalWithoutTax and rate will be calculated. else if only rate is provided then totalwithTax will be calculated as quantity*rate.
 
 ### This are the functionality of SALES MANAGEMENT tab
 ***
