@@ -6,7 +6,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
 >                                                   Center(Temple)
 >                      ____________________________________|_______________________________
->                     /                                    |                              \
+>                     /                                    |                               \
 >                 Cost Category1                    Cost Category2                  Cost Category3
 >               /  .... | ..     \                   / ........ \                  / .... | ..... \
 >             cc1      cc2       cc3               cc1         cc2               cc1    cc2      cc3
@@ -18,4 +18,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
 
 
-hgjhg
+# ROLES :
+# Data Model : 
+# Use Cases : 
+# Important FAQs : 
