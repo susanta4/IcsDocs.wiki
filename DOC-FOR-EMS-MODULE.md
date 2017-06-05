@@ -18,7 +18,183 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
 > **cc -> cost centre
 
-## Roles :
+## Roles : 
+**HOD,VH,CostCategoryOwner,Finance Head,HR ** -
+
+ ### HOD(ROLE_CC_OWNER) -- HOD running the department raises **EAR (Expense Approval Request)**.
+ ### VH(ROLE_CG_OWNER) -- Vertical Head approves / rejects the EAR.
+ ### CostCategoryOwner(ROLE_COSTCAT_OWNER) -- Configure all costcenters under a cost category.
+ ### Finance Head(ROLE_FINANCE) -- configure everything for all costcategory.
+ ### HR(ROLE_HR_MGR) -- 
+
 ## Data Model : 
+
+  ### Data Model for HOD -
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+
+### Data Model for VH -
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+
+### Data Model for CostCategoryOwner -
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+
+### Data Model for Finance Head -
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+
+### Data Model for HR -
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
+   *
 ## Use Cases : 
+  
+  ### For HOD :- On logging it gives 4 menus 
+     1. Expense Approval -
+          * Raise New Request -
+          * Draft Request -
+          * Submitted Request - 
+          * Approved Request - 
+          * Rejected Request - 
+          * Escalated Request - 
+
+     2. Expense Reimbursement - 
+
+          * File Report - 
+          * Draft Reports -
+          * Submitted Reports - 
+          * Approved Reports - 
+          * Rejected Reports - 
+          * Escalated Reports - 
+          * Settled Reports - 
+       
+
+     3. Dashboard - 
+   
+        * Expense Summary -
+        * Budget Summary - 
+        * Statement - 
+        * Month Wise Year Budget - 
+     
+     4. Help -  
+
+### For VH :-
+   On logging it opens two tabs(Expense Management,HR Management)
+   **Expense Management** - On click this tab it shows 7 menus......
+
+     1. Expense Approval -
+          
+          * Submitted Request - 
+          * Approved Request - 
+          * Rejected Request - 
+          * Escalated Request - 
+
+     2. Expense Reimbursement - 
+
+          * Submitted Reports - 
+          * Approved Reports - 
+          * Rejected Reports - 
+          * Escalated Reports - 
+          * Settled Reports - 
+       
+
+     3. Dashboard - 
+   
+        * Expense Summary -
+        * Budget Summary - 
+        * Statement - 
+        * Month Wise Year Budget - 
+     
+     4. Help - 
+ 
+
+### For CostCategoryOwner :-
+
+### For Finance Head :-
+
+### For HR :-
+
 ## Important FAQs : 
+
+ Q. How 
