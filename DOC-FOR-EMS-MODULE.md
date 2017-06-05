@@ -19,12 +19,17 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 > **cc -> cost centre
 
 ## Roles : 
+
 **HOD,VH,CostCategoryOwner,Finance Head,HR ** -
 
  ### HOD(ROLE_CC_OWNER) -- HOD running the department raises **EAR (Expense Approval Request)**.
+
  ### VH(ROLE_CG_OWNER) -- Vertical Head approves / rejects the EAR.
+
  ### CostCategoryOwner(ROLE_COSTCAT_OWNER) -- Configure all costcenters under a cost category.
+
  ### Finance Head(ROLE_FINANCE) -- configure everything for all costcategory.
+
  ### HR(ROLE_HR_MGR) -- 
 
 ## Data Model : 
@@ -109,7 +114,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
    *
 
-### Data Model for HR -
+ ### Data Model for HR -
    *
    *
    *
@@ -128,10 +133,14 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
    *
    *
+
+
 ## Use Cases : 
   
   ### For HOD :- On logging it gives 4 menus 
+
      1. Expense Approval -
+
           * Raise New Request -
           * Draft Request -
           * Submitted Request - 
@@ -160,8 +169,9 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
      4. Help -  
 
 ### For VH :-
+
    On logging it opens two tabs(Expense Management,HR Management)
-   **Expense Management** - On click this tab it shows 7 menus......
+   **Expense Management** - On click this tab it shows 4 menus......
 
      1. Expense Approval -
           
