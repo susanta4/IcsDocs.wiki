@@ -16,7 +16,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 >             |            ...        |              |      ....  |               |   ...  |     ..  |
 >              \          |          /                \          /                 \       |        /  
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
-
+> **cc -> cost centre
 
 ## Roles :
 ## Data Model : 
