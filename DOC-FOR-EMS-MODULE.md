@@ -18,25 +18,26 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
 > **cc -> cost centre
 
+
 ## Roles : 
 
 **HOD,VH,CostCategoryOwner,Finance Head,HR ** -
 
- ### HOD(ROLE_CC_OWNER) -- HOD running the department raises **EAR (Expense Approval Request)**.
+ ### HOD(ROLE_CC_OWNER) :+1:  HOD running the department raises **EAR (Expense Approval Request)**.
 
- ### VH(ROLE_CG_OWNER) -- Vertical Head approves / rejects the EAR.
+ ### VH(ROLE_CG_OWNER) :+1:  Vertical Head approves / rejects the EAR.
 
- ### CostCategoryOwner(ROLE_COSTCAT_OWNER) -- Configure all costcenters under a cost category.
+ ### CostCategoryOwner(ROLE_COSTCAT_OWNER) :+1:  Configure all costcenters under a cost category.
 
- ### Finance Head(ROLE_FINANCE) -- configure everything for all costcategory.
+ ### Finance Head(ROLE_FINANCE) :+1:  configure everything for all costcategory.
 
- ### HR(ROLE_HR_MGR) -- 
+ ### HR(ROLE_HR_MGR) :+1:  Handling human resource issues, managing employees like. leave record,payment issues etc.
 
 ## Data Model : 
 
-  ### Data Model for HOD -
-   *
-   *
+  ### Data Model for HOD - 
+   *  
+   * 
    *
    *
    *
@@ -54,7 +55,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
    *
 
-### Data Model for VH -
+### Data Model for VH - 
    *
    *
    *
@@ -141,7 +142,9 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
      1. Expense Approval -
 
-          * Raise New Request -
+          * Raise New Request - To raise a request go to expense management tab -> click Raise new request -> fill the form -> submit.
+   Details of the form :+1: 
+  
           * Draft Request -
           * Submitted Request - 
           * Approved Request - 
@@ -167,6 +170,8 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
         * Month Wise Year Budget - 
      
      4. Help -  
+
+ **HR Management** - On click this tab it shows 4 tables......
 
 ### For VH :-
 
@@ -197,6 +202,8 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
         * Month Wise Year Budget - 
      
      4. Help - 
+
+ **HR Management** - On click this tab it shows 4 tables......
  
 
 ### For CostCategoryOwner :-
@@ -207,4 +214,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
 ## Important FAQs : 
 
- Q. How 
+ Q. What is budget category ?
+Ans :-1:  
+
+ Q.
