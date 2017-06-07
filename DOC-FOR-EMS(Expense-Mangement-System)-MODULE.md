@@ -31,7 +31,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
  ### Finance Head(ROLE_FINANCE) :+1:  configure everything for all costcategory.
 
- ### HR(ROLE_HR_MGR) :+1:  Handling human resource issues, managing employees like. leave record,payment issues etc.
+ ### HR(ROLE_HR_MGR) :+1:  Handling human resource issues,assign FMA, managing employees like. leave record,payment issues etc.
 
 ## Data Model : 
 
@@ -136,7 +136,13 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
 
 
-## Use Cases : 
+## Use Cases :  
+
+  ### For Cost Category Owner :- 
+        Can only view all Expense Management related data. Such as all vertical and departments(Cost Centers) assign to the vertical. Expense details are also available but no edit/modification is allowed to this role.
+
+  ### For Finance Head :- 
+        Managing department(costcenter) and vertical(costcentregruop). Configuring budget and budget plan and handling some lock to grant access permission for other users.
   
   ### For HOD :- On logging it gives 4 menus 
 
