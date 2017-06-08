@@ -144,33 +144,36 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
   ### For Finance Head :- 
         Managing department(costcenter) and vertical(costcentregruop). Configuring budget and budget plan and handling some lock to grant access permission for other users.
   
-  ### For HOD :- On logging it gives 4 menus 
+  ### For HOD :- HOD running the department raises **EAR (Expense Approval Request) **.Submit file report(ERR),processing salary of the employee.
+     On logging it gives 4 menus 
 
      1. Expense Approval -
 
           * Raise New Request - To raise a request go to expense management tab -> click Raise new request -> fill the form -> submit.
    Details of the form :+1: 
   
-          * Draft Request -
-          * Submitted Request - 
-          * Approved Request - 
-          * Rejected Request - 
-          * Escalated Request - 
+          * Draft Request - A filled in EAR form at saved state, not submitted,which can be submitted in future.
+          * Submitted Request - Show all submitted EAR
+          * Approved Request - Show all approved EAR
+          * Rejected Request - If EAR is rejected by VH, it will show here
+          * Escalated Request - Request for increasing EAR amount
 
      2. Expense Reimbursement - 
 
-          * File Report - 
-          * Draft Reports -
-          * Submitted Reports - 
-          * Approved Reports - 
-          * Rejected Reports - 
+          * File Report - It keeps records of all expense details for the approved EAR. Actually this is used to settle.To file report for an approved EAR go to click on file report -> It will show all unsettled Expense with no of expense items-> choose no of items -> select a row you want to settle -> fill your expenses each line for each item in your bill -> Submit
+
+Note: amount can not be more than EAR approved amount.
+          * Draft Reports - 
+          * Submitted Reports - Show all submitted File report
+          * Approved Reports - Show all File report approved by VH
+          * Rejected Reports - Show all rejected file report
           * Escalated Reports - 
-          * Settled Reports - 
+          * Settled Reports - Show all settled report
        
 
      3. Dashboard - 
    
-        * Expense Summary -
+        * Expense Summary - show details of Budget Summary,Budget Upload Details,Manual Updates List,Budget updates by EMS Process,Donationsummary List,Donations List.
         * Budget Summary - 
         * Statement - 
         * Month Wise Year Budget - 
@@ -186,24 +189,24 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
      1. Expense Approval -
           
-          * Submitted Request - 
-          * Approved Request - 
-          * Rejected Request - 
+          * Submitted Request - To approve submitted EAR request
+          * Approved Request - Show all approved EAR request by the VH
+          * Rejected Request - Show all rejected EAR request by the VH
           * Escalated Request - 
 
      2. Expense Reimbursement - 
 
-          * Submitted Reports - 
-          * Approved Reports - 
-          * Rejected Reports - 
+          * Submitted Reports - To approve submitted ERR request
+          * Approved Reports - Show all approved ERR request by the VH
+          * Rejected Reports - Show all rejected ERR request by the VH
           * Escalated Reports - 
-          * Settled Reports - 
+          * Settled Reports - Show all settled invoice by the VH
        
 
      3. Dashboard - 
    
-        * Expense Summary -
-        * Budget Summary - 
+        * Expense Summary - Show expense summary for all cost centers under the VH
+        * Budget Summary - Show budget summary for all cost centers under the VH
         * Statement - 
         * Month Wise Year Budget - 
      
@@ -211,16 +214,44 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
  **HR Management** - On click this tab it shows 4 tables......
  
-
-### For CostCategoryOwner :-
-
-### For Finance Head :-
-
-### For HR :-
+### For HR :- Load individual details to the system and assign of FMA for individual(Basic,allowance,tax etc), 
 
 ## Important FAQs : 
 
  Q. What is budget category ?
 Ans :-1:  
 
- Q.
+ Q. What is cost Category?
+ Ans :+1:  A number of cost centers are under a cost category to make laxmi related work easy.One center  can have more than one cost category.
+
+Q. What is Cost Center ?
+Ans :+1:  A cost center is assigned to a department if there is any laxmi transaction. This defines budget for a department.The head of cost center is HOD
+
+Q. What is Cost Center Group ?
+Ans :+1: A number of cost center in a particular cost category makes cost center group. This makes it easy to handle cost centers because there may be many cost centers under a cost category and it is difficult to maintain all by one. The head of cost Center Group is Vertical Head(VH)
+ 
+Q. What is EAR?
+Ans :+1: EAR stands for Expense Approval Request. For any expense in a department first HOD should rise a  approval request to the VH. To create EAR goto Expense Management section.
+
+Q. What is ERR?
+Ans :+1: Giving all expense details for a approved EAR , ERR is submitted by HOD and approved by VH and settled by
+
+Q. Why I can not raise EAR even after filling all details ?
+Ans :+1: Check your budget is less than the EAR amount or not? If so update budget.
+
+Q. How to update budget and who has the permission ?
+Ans :+1: Finance head can update budget for all cost centers in a center.
+
+Q. How to create ERR request by HOD?
+Ans :+1:  Goto Expense Reimbursement -> click File report -> choose no of expense items -> select an Invoice-> click settle -> Fill expense details -> click Submit
+
+Q. How to approve EAR by Vertical Head(VH) ?
+Ans :+1:  Goto Expense Approval -> click Submitted request -> click one EAR request -> check details and put a comment -> click Submit
+
+Q. Q. How to approve ERR by Vertical Head(VH) ?
+Ans :+1:  Goto Expense Reimbursement -> click Submitted request -> click one ERR request -> check details and put a comment -> click Submit
+
+Q. When EAR is auto approved at the time of EAR creation ?
+Ans :+1: 
+
+Q. 
