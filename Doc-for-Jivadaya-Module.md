@@ -12,3 +12,5 @@ Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Cle
 ## Data Model : 
 
 ## Use Cases : 
+
+## Important FAQs : 
