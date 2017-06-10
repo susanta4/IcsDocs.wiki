@@ -13,9 +13,10 @@ Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Cle
 
 ## Use Cases : 
   ### For role Jivadaya Admin : 
-    On logging it gives 10 menus - 1. Individual 2.Book Master 3. Order Management 4.Inward Entry 5.Challan Management 6. Campaign Management 7.Scores 8. Reports 9. DashBoard 10. Search 
+    On logging it gives 10 menus - 1. Individual 2.Book Master 3. Order Management 4.Inward Entry 5.Challan Management 6. Campaign Management 7.Scores 8. Reports 9. DashBoard 10. Search.
+
        
-    1. Individual :+1: it shows all individuals of the logged in department. You can add new individual using 'create' button.
+   1. Individual :+1: it shows all individuals of the logged in department. You can add new individual using 'create' button.
 
    2. Book Master :+1: It shows all books and their stocks,price etc. If there is multiple books entry for a particular book then you can merge all books to the original one by using 'Merge' button present bottom of the Book list table. You can also add,update,delete books using other buttons(+,/ etc) present there. To handle(add,update,delete) bottom table(BookStock List) first select a book from top table(Book List). Bulk upload of books is also possible , to know procedure check FAQs.
 
