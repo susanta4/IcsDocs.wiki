@@ -58,7 +58,7 @@ Q. How to prepare a challan ?
 Ans : Go to Order management tab -> Select the order and click prepare. Only challan with status Draft can be prepared.
 
 Q. What is the use of quickIssue and settle?
-Ans : If you want to settle(due amount deposited) challan at the time of issue order
+Ans : If you want to settle(if total amount paid) challan at the time of issue order
 
 Q. How to pay for a challan ?
 Ans : Go to challan Management tab -> select a challan -> click pay -> Fill payment details(For Cash bank details not required) -> Submit.
@@ -72,3 +72,23 @@ Ans : Go to challan management tab -> select the challan first -> click settle -
 Q. How can I see all payment records for a challan.
 Ans: Go to Challan management tab -> select the challan you want to see payment ref for -> Third table(Payments) from top will show all payment record for the selected challan.
 
+Q. How to download book scores for a particular day ?
+Ans : Go to scores tab -> click print -> choose a day ->click Ok.
+
+Q. How to see Profit Report ?
+Ans : Go to Report tab -> click Profit Report.
+
+Q. How to see Payment Report Report ?
+Ans : Go to Report tab -> click Payment Report Report.
+
+Q. How to see Book Sold Report ?
+Ans : Go to Report tab -> click Book Sold Report.
+
+Q. How to see Daily Settlement Report  ?
+Ans : Go to Report tab -> click Daily Settlement Report.
+
+Q. How to see All Distributor Report ?
+Ans : Go to Report tab -> click All Distributor Report.
+
+Q. How to see Unsettled Challan Details Report ?
+Ans : Go to Report tab -> click Unsettled Challan Details Report.
