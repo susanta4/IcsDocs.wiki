@@ -8,4 +8,4 @@ DATA MODEL/PROCEDURE :
  3. Accept people/devotee from the preference for the seva
  4. Allot people/devotee for the actual seva for a day and email/sms to the devotees as a reminder.
 
-Use Cases : -   
+Use Cases : -   first create a generic chart-> add preference individually/in bulk ->accept preference -> allot seva -> print.
